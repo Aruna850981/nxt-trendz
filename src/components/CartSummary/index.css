@@ -1,6 +1,5 @@
 /* Write your CSS here */
 
-
 .cart-summary-container {
   display: flex;
   flex-direction: column;
@@ -71,4 +70,104 @@
   .d-lg-none {
     display: none;
   }
+}
+
+/* Popup container */
+.payment-popup {
+  background-color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 450px;
+  margin: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Popup heading */
+.payment-popup h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #0b69ff;
+}
+
+/* Payment options container */
+.payment-popup label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.payment-popup input[type='radio'] {
+  margin-right: 12px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* Order summary section */
+.payment-popup hr {
+  margin: 20px 0;
+  border: 0.5px solid #ccc;
+}
+
+.payment-popup p {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.payment-popup p span {
+  font-weight: 600;
+}
+
+/* Confirm Order button */
+.payment-popup button {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Confirm Order button styles */
+.payment-popup button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  color: #666;
+}
+
+.payment-popup button:not(:disabled) {
+  background-color: #0b69ff;
+  color: #fff;
+}
+
+.payment-popup button:not(:disabled):hover {
+  background-color: #0953cc;
+}
+
+/* Success message */
+.payment-popup .success-msg {
+  color: green;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* Close button */
+.payment-popup button:last-child {
+  background-color: #f1f1f1;
+  color: #333;
+  margin-top: 10px;
+}
+
+.payment-popup button:last-child:hover {
+  background-color: #ddd;
 }
